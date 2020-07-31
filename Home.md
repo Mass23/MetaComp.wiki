@@ -11,8 +11,8 @@ The input file is a tab-delimited file with the sample ids in the first column, 
 Example:
 
 ***
-sample1     sample1_annotation.gff     sample1_contigs.fna
-sample2     sample2_annotation.gff     sample2_contigs.fna
+- sample1     sample1_annotation.gff     sample1_contigs.fna
+- sample2     sample2_annotation.gff     sample2_contigs.fna
 ***
 
 
