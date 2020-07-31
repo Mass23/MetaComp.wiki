@@ -6,7 +6,7 @@ Welcome to MetaComp, the pipeline for comparative metagenomics!
 - Builds a phylogenetic tree for the alignments: MCtree.py
 
 ***
-## 2. Parsing
+## 2. Parsing: MCparse.py
 ### 2.1 Input file
 The input file is a comma-separated file with the sample ids in the first column, gff files in the second and the fasta files in the third.
 Example:
@@ -34,11 +34,11 @@ Filters the alignment, for each sequence in the alignment:
 - Calculate the identity with the KEGG db sequences and only keeps the sequence if the identity is higher than the defined threshold.
 - Keeps the sequence if the trimmed length is higher than the length threshold.
 
-### 3.4 Alignemnt statistics
+### 3.4 Alignment statistics
 Creates as file that contains GC, length, identity with the closest KEGG db sequence for all the sequences that passed filtering.
 
 ***
-## 4. Tree building
+## 4. Tree building: MCphylotree.py
 
 ***
-## 5. CodeML dn/ds analysis
+## 5. CodeML dn/ds analysis: MCselection.py
