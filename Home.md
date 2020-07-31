@@ -1,4 +1,4 @@
-Welcome to the MetaComp wiki, the pipeline for comparative metagenomics!
+Welcome to MetaComp, the pipeline for comparative metagenomics!
 
 # 1. MetaComp framework
 The general framework is to:
