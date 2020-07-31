@@ -7,12 +7,12 @@ Welcome to MetaComp, the pipeline for comparative metagenomics!
 
 # 2. Parsing
 ### 2.1 Input file
-The input file is a tab-delimited file with the sample ids in the first column, gff files in the second and the fasta files in the third.
+The input file is a comma-separated file with the sample ids in the first column, gff files in the second and the fasta files in the third.
 Example:
 
 ***
-- sample1     sample1_annotation.gff     sample1_contigs.fna
-- sample2     sample2_annotation.gff     sample2_contigs.fna
+- sample1,sample1_annotation.gff,sample1_contigs.fna
+- sample2,sample2_annotation.gff,sample2_contigs.fna
 ***
 
 
