@@ -7,7 +7,12 @@ Welcome to MetaComp, the pipeline for comparative metagenomics!
 
 # 2. Parsing
 
+
 # 3. Alignment
+## 3.1 Querying KEGG API
+## 3.2 Align sequences to KEGG db (using macse)
+## 3.3 Alignment filtering
+Filters sequences based on identity with the KEGG db and length.
 
 # 4. Tree building
 
