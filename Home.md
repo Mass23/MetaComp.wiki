@@ -24,21 +24,20 @@ This script creates a count file of the KEGG ortholog groups with samples as col
 ### 3.1 KEGG API database
 Queries the KEGG API using the KO number to retrieve all the sequences of the KO in the GENES db (hereafter will be referred to as KEGG db).
 
-### 3.2 Align sequences to KEGG db (using macse)
-Aligns the KEGG db to the metagenomic gene sequences using macse (https://bioweb.supagro.inra.fr/macse/), as it allows to find frameshifts. The -seq_lr argument is used for the metagenomic sequences to allow lower penalties compare to the KEGG db sequences.
+### 3.2 Alignment filtering
+Filters the query sequences:
+- Keeps only sequences starting with start codon (ATG)
+- Trims the sequences at the first instance of a stop codon
 
-### 3.3 Alignment filtering
-Filters the alignment, for each sequence in the alignment:
-- Trims the sequences so they start at the beginning of a codon and ends at the end of another.
-- Trims the sequences when a stop codon or a frameshift is found.
-- Calculate the identity with the KEGG db sequences and only keeps the sequence if the identity is higher than the defined threshold.
-- Keeps the sequence if the trimmed length is higher than the length threshold.
-
-### 3.4 Alignment statistics
-Creates as file that contains GC, length, identity with the closest KEGG db sequence for all the sequences that passed filtering.
+### 3.3 Align sequences to KEGG db (using macse)
+Aligns the KEGG db to the metagenomic gene sequences using macse (https://bioweb.supagro.inra.fr/macse/), as it allows to find frameshifts. The -seq_lr argument is used to allow lower penalties on the metagenomics sequences compared to the KEGG db sequences.
+- Outputs a filtered fasta file 'K*****_clean.fasta'
 
 ***
 ## 4. Tree building: MCphylotree.py
 
 ***
-## 5. CodeML dn/ds analysis: MCselection.py
+## 5. Alignment statistics: MCalnstats.py
+
+***
+## 6. HyPhy ready file: MChyphy.py
